@@ -1,0 +1,17 @@
+Product page :
+https://buy.garmin.com/en-US/US/p/557294#specs
+
+How LIDAR works:
+https://www.sparkfun.com/news/2435
+
+Hookup guide:
+https://learn.sparkfun.com/tutorials/lidar-lite-v3-hookup-guide
+
+
+Type de sortie du lidar:
+matricielle, geojson,csv ...
+la structure de la données: champs
+
+
+Quelle sont les informations que le robot va recupere et sous quelle forme ?
+Comment l'informat est envoyée ? Quand ?
