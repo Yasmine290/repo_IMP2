@@ -1,0 +1,4066 @@
+[
+  {
+    "timestamp": 36666,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 99,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 40130,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 95,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 43594,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 93,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 47057,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 97,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 50522,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 78,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 53985,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 117,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 57450,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": -1,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 60936,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 90,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 64400,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 157,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 67868,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 64,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 71330,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 218,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 74802,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 173,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 78270,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": -1,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 81756,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 64,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 85218,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 193,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 88688,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 196,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 92158,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 180,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 95628,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 133,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 99094,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 99,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 102558,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 109,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 106023,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 161,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 109492,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 143,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 112959,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 92,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 116423,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 98,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 119887,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 50,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 123348,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 132,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 126815,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 22,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 130275,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 21,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 133734,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 19,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 137194,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 18,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 140653,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 18,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 144113,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 20,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 147572,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 53,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 151033,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 51,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 154496,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 50,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 157957,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 51,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 161418,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 54,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 164880,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 43,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 168341,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 68,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 171803,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 84,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 175266,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 62,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 178728,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 64,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 182191,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 76,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 185654,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 76,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 189117,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 54,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 196040,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 45,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 199500,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 85,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  },
+  {
+    "timestamp": 202964,
+    "robot_id": 1,
+    "ticks_droite": 0,
+    "ticks_gauche": 0,
+    "ultrasonic_cm": 43,
+    "lidar_scan": [
+      {
+        "angle": 0,
+        "distance_cm": 0
+      },
+      {
+        "angle": 10,
+        "distance_cm": 0
+      },
+      {
+        "angle": 20,
+        "distance_cm": 0
+      },
+      {
+        "angle": 30,
+        "distance_cm": 0
+      },
+      {
+        "angle": 40,
+        "distance_cm": 0
+      },
+      {
+        "angle": 50,
+        "distance_cm": 0
+      },
+      {
+        "angle": 60,
+        "distance_cm": 0
+      },
+      {
+        "angle": 70,
+        "distance_cm": 0
+      },
+      {
+        "angle": 80,
+        "distance_cm": 0
+      },
+      {
+        "angle": 90,
+        "distance_cm": 0
+      },
+      {
+        "angle": 100,
+        "distance_cm": 0
+      },
+      {
+        "angle": 110,
+        "distance_cm": 0
+      },
+      {
+        "angle": 120,
+        "distance_cm": 0
+      },
+      {
+        "angle": 130,
+        "distance_cm": 0
+      },
+      {
+        "angle": 140,
+        "distance_cm": 0
+      },
+      {
+        "angle": 150,
+        "distance_cm": 0
+      },
+      {
+        "angle": 160,
+        "distance_cm": 0
+      },
+      {
+        "angle": 170,
+        "distance_cm": 0
+      },
+      {
+        "angle": 180,
+        "distance_cm": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cartographie 2D Radar – Double Distance (JSON)</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Roboto, sans-serif;
+      display: flex;
+      height: 100vh;
+      background: #0f172a;
+      color: #e2e8f0;
+    }
+
+    .sidebar {
+      width: 260px;
+      background: #1e293b;
+      border-right: 1px solid #334155;
+      padding: 18px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      box-shadow: 2px 0 10px rgba(0,0,0,0.3);
+    }
+
+    .sidebar h1 {
+      font-size: 18px;
+      color: #38bdf8;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .panel {
+      background: #0f172a;
+      border-radius: 12px;
+      padding: 12px 14px;
+      border: 1px solid #334155;
+    }
+
+    label {
+      font-size: 13px;
+      color: #94a3b8;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    input[type="file"],
+    select {
+      width: 100%;
+      background: #1e293b;
+      border: 1px solid #475569;
+      border-radius: 6px;
+      color: #e2e8f0;
+      padding: 6px;
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+
+    button {
+      background: #38bdf8;
+      color: #0f172a;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 12px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      margin-right: 6px;
+      transition: all 0.2s ease;
+    }
+    button:hover { background: #0ea5e9; }
+    button:disabled { background: #475569; cursor: not-allowed; }
+
+    .stat { font-size: 12px; color: #94a3b8; margin-top: 4px; }
+
+    .map-container {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .map-header {
+      height: 50px;
+      background: #1e293b;
+      border-bottom: 1px solid #334155;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 18px;
+      box-sizing: border-box;
+      color: #e2e8f0;
+      font-size: 14px;
+    }
+
+    #mapCanvas {
+      flex: 1;
+      background: radial-gradient(circle at center, #0f172a 0%, #020617 100%);
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="sidebar">
+    <h1>Cartographie 2D Double Distance</h1>
+
+    <div class="panel">
+      <label for="jsonInput">Charger un fichier JSON</label>
+      <input type="file" id="jsonInput" accept=".json" />
+      <small style="font-size:11px;color:#64748b;">
+        Format : [{x,y,angles:[{angle,distance_near,distance_far}]}]
+      </small>
+    </div>
+
+    <div class="panel">
+      <label>Lecture</label>
+      <button id="btnPlay" disabled>▶ Lecture</button>
+      <button id="btnStop" disabled>⏹ Stop</button>
+      <div class="stat">Position: <span id="idx">0</span></div>
+    </div>
+
+    <div class="panel">
+      <label>Échelle</label>
+      <select id="scaleSelect">
+        <option value="1">x1</option>
+        <option value="2">x2</option>
+        <option value="0.5">x0.5</option>
+      </select>
+      <div class="stat">🔴 = Proche | 🟠 = Lointain</div>
+      <div class="stat">🟦 = Trajectoire</div>
+    </div>
+
+    <div class="panel">
+      <label>Statistiques</label>
+      <div class="stat">Nb positions : <span id="nbPoints">0</span></div>
+    </div>
+  </div>
+
+  <div class="map-container">
+    <div class="map-header">
+      <span>Vue cartographique (double distance)</span>
+      <span id="infoPos">x: -, y: -</span>
+    </div>
+    <canvas id="mapCanvas"></canvas>
+  </div>
+
+  <script>
+    // === Variables globales ===
+    const canvas = document.getElementById("mapCanvas");
+    const ctx = canvas.getContext("2d");
+    const jsonInput = document.getElementById("jsonInput");
+    const btnPlay = document.getElementById("btnPlay");
+    const btnStop = document.getElementById("btnStop");
+    const idxSpan = document.getElementById("idx");
+    const nbPointsSpan = document.getElementById("nbPoints");
+    const infoPos = document.getElementById("infoPos");
+    const scaleSelect = document.getElementById("scaleSelect");
+
+    let width, height;
+    let dataPoints = [];
+    let currentIndex = 0;
+    let timer = null;
+    let scale = 1;
+
+    // === Redimensionnement canvas ===
+    function resizeCanvas() {
+      width = canvas.clientWidth;
+      height = canvas.clientHeight;
+      canvas.width = width;
+      canvas.height = height;
+      redraw();
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    // === Chargement JSON ===
+    jsonInput.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        dataPoints = JSON.parse(evt.target.result);
+        nbPointsSpan.textContent = dataPoints.length;
+        currentIndex = 0;
+        redraw();
+        btnPlay.disabled = dataPoints.length === 0;
+        btnStop.disabled = true;
+      };
+      reader.readAsText(file);
+    });
+
+    // === Lecture / arrêt ===
+    btnPlay.addEventListener("click", () => {
+      if (dataPoints.length === 0) return;
+      btnPlay.disabled = true;
+      btnStop.disabled = false;
+      startPlayback();
+    });
+    btnStop.addEventListener("click", stopPlayback);
+
+    function startPlayback() {
+      timer = setInterval(() => {
+        if (currentIndex >= dataPoints.length) {
+          stopPlayback();
+          return;
+        }
+        const p = dataPoints[currentIndex];
+        handleNewPoint(p);
+        currentIndex++;
+        idxSpan.textContent = currentIndex;
+      }, 350);
+    }
+
+    function stopPlayback() {
+      if (timer) clearInterval(timer);
+      timer = null;
+      btnPlay.disabled = dataPoints.length === 0;
+      btnStop.disabled = true;
+    }
+
+    // === Mise à jour visuelle ===
+    function handleNewPoint(p) {
+      redraw(p);
+      infoPos.textContent = `x:${p.x.toFixed(2)}  y:${p.y.toFixed(2)}`;
+    }
+
+    function redraw(currentPoint = null) {
+      ctx.clearRect(0, 0, width, height);
+      drawGrid();
+      drawPath();
+
+      // points précédents
+      for (let i = 0; i < currentIndex; i++) {
+        const p = dataPoints[i];
+        if (p.angles) drawScan(p);
+      }
+
+      if (currentPoint) {
+        drawRobot(currentPoint);
+        if (currentPoint.angles) drawScan(currentPoint);
+      }
+    }
+
+    // === Grille ===
+    function drawGrid() {
+      const step = 50;
+      ctx.strokeStyle = "rgba(148,163,184,0.1)";
+      ctx.lineWidth = 1;
+      for (let x = 0; x < width; x += step) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, height);
+        ctx.stroke();
+      }
+      for (let y = 0; y < height; y += step) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(width, y);
+        ctx.stroke();
+      }
+    }
+
+    // === Trajectoire ===
+    function drawPath() {
+      if (dataPoints.length === 0) return;
+      ctx.strokeStyle = "#38bdf8";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      for (let i = 0; i < currentIndex; i++) {
+        const p = worldToScreen(dataPoints[i].x, dataPoints[i].y);
+        if (i === 0) ctx.moveTo(p.x, p.y);
+        else ctx.lineTo(p.x, p.y);
+      }
+      ctx.stroke();
+    }
+
+    // === Balayage LiDAR double distance ===
+    function drawScan(p) {
+      p.angles.forEach(a => {
+        const rad = (a.angle * Math.PI) / 180;
+
+        // --- Points proches (rouge)
+        if (a.distance_near) {
+          const ox1 = p.x + Math.cos(rad) * (a.distance_near / 100);
+          const oy1 = p.y + Math.sin(rad) * (a.distance_near / 100);
+          const s1 = worldToScreen(ox1, oy1);
+          ctx.fillStyle = "#ef4444";
+          ctx.beginPath();
+          ctx.arc(s1.x, s1.y, 2, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        // --- Points lointains (orange)
+        if (a.distance_far) {
+          const ox2 = p.x + Math.cos(rad) * (a.distance_far / 100);
+          const oy2 = p.y + Math.sin(rad) * (a.distance_far / 100);
+          const s2 = worldToScreen(ox2, oy2);
+          ctx.fillStyle = "#f97316";
+          ctx.beginPath();
+          ctx.arc(s2.x, s2.y, 2, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      });
+    }
+
+    // === Robot ===
+    function drawRobot(p) {
+      const s = worldToScreen(p.x, p.y);
+      ctx.save();
+      ctx.translate(s.x, s.y);
+      ctx.fillStyle = "#38bdf8";
+      ctx.beginPath();
+      ctx.moveTo(10, 0);
+      ctx.lineTo(-8, -6);
+      ctx.lineTo(-8, 6);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // === Transformation monde → écran ===
+    function worldToScreen(x, y) {
+      const cx = width / 2;
+      const cy = height / 2;
+      return { x: cx + x * 60 * scale, y: cy - y * 60 * scale };
+    }
+
+    scaleSelect.addEventListener("change", e => {
+      scale = parseFloat(e.target.value);
+      redraw();
+    });
+  </script>
+</body>
+</html>
